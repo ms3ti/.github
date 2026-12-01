@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://ms3ti.com.br/ms3ti_light.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://ms3ti.com.br/ms3ti_dark.svg">
-  <img alt="MS3TI" src="https://ms3ti.com.br/ms3ti_dark.svg" width="260">
+  <img alt="MS3TI" src="https://ms3ti.com.br/ms3ti_Blue.svg" width="260">
 </picture>
 
 ### 🚀 Transformamos Ideias em Soluções Digitais
