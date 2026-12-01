@@ -159,11 +159,20 @@ Sustentação N2 e N3, suporte 24x7 para operações críticas e gestão rápida
 [#-empresas-que-confiam-em-nosso-trabalho](#-empresas-que-confiam-em-nosso-trabalho)
 
 <p align="center">
-<img src="https://ms3ti.com.br/images/clientes/Petrobras.webp" height="36"/>&nbsp;&nbsp;&nbsp;
-<img src="https://ms3ti.com.br/images/clientes/Vallourec.webp" height="36"/>&nbsp;&nbsp;&nbsp;
+<img src="https://ms3ti.com.br/images/clientes/AEDOS.webp" height="36"/>&nbsp;&nbsp;&nbsp;
+<img src="https://ms3ti.com.br/images/clientes/CNI.webp" height="36"/>&nbsp;&nbsp;&nbsp;
+<img src="https://ms3ti.com.br/images/clientes/Digitale.webp" height="36"/>&nbsp;&nbsp;&nbsp;
+<img src="https://ms3ti.com.br/images/clientes/dtcode.webp" height="36"/>&nbsp;&nbsp;&nbsp;
+<img src="https://ms3ti.com.br/images/clientes/fama-solucoes.webp" height="36"/>&nbsp;&nbsp;&nbsp;
+<img src="https://ms3ti.com.br/images/clientes/GuaruClean.webp" height="36"/>&nbsp;&nbsp;&nbsp;
+<img src="https://ms3ti.com.br/images/clientes/InstitutoTreno.webp" height="36"/>&nbsp;&nbsp;&nbsp;
 <img src="https://ms3ti.com.br/images/clientes/MetroSP.webp" height="36"/>&nbsp;&nbsp;&nbsp;
+<img src="https://ms3ti.com.br/images/clientes/Petrobras.webp" height="36"/>&nbsp;&nbsp;&nbsp;
 <img src="https://ms3ti.com.br/images/clientes/PrefeituraGoiania.webp" height="36"/>&nbsp;&nbsp;&nbsp;
+<img src="https://ms3ti.com.br/images/clientes/SESISENAISP.webp" height="36"/>&nbsp;&nbsp;&nbsp;
+<img src="https://ms3ti.com.br/images/clientes/Supernosso.webp" height="36"/>&nbsp;&nbsp;&nbsp;
 <img src="https://ms3ti.com.br/images/clientes/SompoSeguros.webp" height="36"/>&nbsp;&nbsp;&nbsp;
+<img src="https://ms3ti.com.br/images/clientes/Vallourec.webp" height="36"/>&nbsp;&nbsp;&nbsp;
 <img src="https://ms3ti.com.br/images/clientes/ZGA.webp" height="36"/>
 </p>
 
